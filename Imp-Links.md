@@ -13,3 +13,7 @@ copy files to a folder in typescript:
 
 https://stackoverflow.com/questions/35297600/typescript-tsconfig-output-files-in-certain-folders?rq=1
 
+ChromeExtension TypeScript:
+
+https://github.com/dimkir/chrome-extension-typescript
+
