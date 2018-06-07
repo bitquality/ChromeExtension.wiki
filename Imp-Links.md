@@ -1,3 +1,7 @@
+css tricks opacity:
+
+https://css-tricks.com/manipulating-pixels-using-canvas/
+
 TreeView Sample:
 
 https://codepen.io/anikey99/pen/GJLdrZ
