@@ -27,7 +27,9 @@ http://dev.mariachi.com.br/europel/
  
  
 Data table :
- 
+
+https://github.com/angular/material2/issues/5917
+
 https://stackoverflow.com/questions/49733172/angular-material-triggering-table-data-refresh
  
 https://www.sitepoint.com/chrome-extension-angular-2/
