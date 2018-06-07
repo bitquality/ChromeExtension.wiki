@@ -17,3 +17,35 @@ ChromeExtension TypeScript:
 
 https://github.com/dimkir/chrome-extension-typescript
 
+Company portal:
+ 
+http://dev.mariachi.com.br/europel/
+ 
+ 
+Data table :
+ 
+https://stackoverflow.com/questions/49733172/angular-material-triggering-table-data-refresh
+ 
+https://www.sitepoint.com/chrome-extension-angular-2/
+ 
+vertical menu on left
+ 
+https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_vertical_menu
+ 
+ 
+fixed side bar navigation
+ 
+https://www.w3schools.com/howto/howto_js_sidenav.asp
+ 
+animation modal dialog:
+ 
+https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_sidenav
+https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_modal2
+ 
+ 
+CRUD operations with service:
+ 
+http://www.dotnetmob.com/angular-5-tutorial/angular-5-with-web-api-crud-application/ *****
+https://stackoverflow.com/questions/39535192/angular2-update-ui-after-deleting
+https://adrianmejia.com/blog/2016/10/01/angular-2-tutorial-create-a-crud-app-with-angular-cli-and-typescript/
+https://stackoverflow.com/questions/35763730/difference-between-constructor-and-ngoninit
