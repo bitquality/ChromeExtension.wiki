@@ -32,6 +32,7 @@ Data table :
 ***** https://www.reddit.com/r/Angular2/comments/7fcb78/angular_5_with_material_design_table_filtering/
 ***** https://github.com/marinantonio/angular-mat-table-crud/blob/master/src/app/app.component.css
 **** https://embed.plnkr.co/NOlgqbQJfglLHpl9qppi/
+**** https://www.codeproject.com/Articles/1191341/Angular-to-Angular-with-Angular-Material-UI-Compon
 
 https://github.com/angular/material2/issues/5917
 
