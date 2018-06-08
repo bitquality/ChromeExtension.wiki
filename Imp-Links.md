@@ -57,3 +57,17 @@ http://www.dotnetmob.com/angular-5-tutorial/angular-5-with-web-api-crud-applicat
 https://stackoverflow.com/questions/39535192/angular2-update-ui-after-deleting
 https://adrianmejia.com/blog/2016/10/01/angular-2-tutorial-create-a-crud-app-with-angular-cli-and-typescript/
 https://stackoverflow.com/questions/35763730/difference-between-constructor-and-ngoninit
+
+ng commands:
+
+Actually, it is possible to provide the service (or guard, since that also needs to be provided) when creating the service.
+
+The command is the following...
+
+ng g s services/backendApi --module=app.module
+
+Edit
+
+It is possible to provide to a feature module, as well, you must give it the path to the module you would like.
+
+ng g s services/backendApi --module=services/services.module
