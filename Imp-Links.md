@@ -31,6 +31,7 @@ http://dev.mariachi.com.br/europel/
 Data table :
 ***** https://www.reddit.com/r/Angular2/comments/7fcb78/angular_5_with_material_design_table_filtering/
 ***** https://github.com/marinantonio/angular-mat-table-crud/blob/master/src/app/app.component.css
+***** https://embed.plnkr.co/3QT7JQ/
 **** https://embed.plnkr.co/NOlgqbQJfglLHpl9qppi/
 **** https://www.codeproject.com/Articles/1191341/Angular-to-Angular-with-Angular-Material-UI-Compon
 
@@ -51,6 +52,7 @@ https://www.w3schools.com/howto/howto_js_sidenav.asp
  
 animation modal dialog:
  
+https://embed.plnkr.co/3QT7JQ/ ***** click rename of file
 https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_sidenav
 https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_modal2
  
