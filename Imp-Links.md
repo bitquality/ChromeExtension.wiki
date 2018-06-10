@@ -65,6 +65,9 @@ https://embed.plnkr.co/3QT7JQ/ ***** click rename of file
 https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_sidenav
 https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_modal2
  
+Observable:
+
+https://angularfirebase.com/lessons/sharing-data-between-angular-components-four-methods/
  
 CRUD operations with service:
  
