@@ -67,6 +67,8 @@ https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_modal2
  
 Observable:
 
+https://coryrylan.com/blog/angular-observable-data-services
+
 https://angularfirebase.com/lessons/sharing-data-between-angular-components-four-methods/
  
 CRUD operations with service:
