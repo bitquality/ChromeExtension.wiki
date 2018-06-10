@@ -30,6 +30,8 @@ http://dev.mariachi.com.br/europel/
  
 Data table 
 
+***** https://plnkr.co/edit/r5PMFprgoWbzmFPTK3xN?p=preview
+
 ***** https://stackoverflow.com/questions/45392622/how-do-i-connect-my-md-table-cdk-data-table-to-a-service-to-be-used-as-the-dat
 
 ***** https://www.reddit.com/r/Angular2/comments/7fcb78/angular_5_with_material_design_table_filtering/
