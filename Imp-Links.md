@@ -5,6 +5,8 @@ https://mobirise.com/_l/bootstrap-website-builder/?gclid=EAIaIQobChMIwMu2p63M2wI
 
 css tricks opacity:
 
+dropdown button : https://www.w3schools.com/howto/howto_js_dropdown.asp
+
 https://css-tricks.com/manipulating-pixels-using-canvas/
 
 true height or width: https://www.w3schools.com/css/css_boxmodel.asp 
