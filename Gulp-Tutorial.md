@@ -32,23 +32,40 @@ add some files to the src folder, to finally have something to play with. An ind
 
 `// gulpfile.js`
 `var gulp = require('gulp');`
-`var paths = {`
-  `src: 'src/**/*',`
-  `srcHTML: 'src/**/*.html',`
-  `srcCSS: 'src/**/*.css',`
-  `srcJS: 'src/**/*.js',`
-  `tmp: 'tmp',`
-  `tmpIndex: 'tmp/index.html',`
-  `tmpCSS: 'tmp/**/*.css',`
-  `tmpJS: 'tmp/**/*.js',`
-  `dist: 'dist',`
-  `distIndex: 'dist/index.html',`
-  `distCSS: 'dist/**/*.css',`
-  `distJS: 'dist/**/*.js'`
-`};`
-`gulp.task('default', function () {`
-  `console.log('Hello World!');`
+`var ts = require('gulp-typescript');`
+`var exec = require('child_process').exec;`
+`var browserify = require("browserify");`
+`var source = require('vinyl-source-stream');`
+`var buffer = require('vinyl-buffer');`
+`var uglify = require('gulp-uglify');`
+`var sourcemaps = require('gulp-sourcemaps');`
+`var tsify = require("tsify");`
+`gulp.task('ng-build', function(cb) {`
+    `console.log('running ng build...');`
+    `exec('ng build', function (err, stdout, stderr) {`
+        `console.log(stdout);`
+        `console.log(stderr);`
+        `cb(err);`
+        `return true;`
+    `});`
 `});`
+`gulp.task('content-script', function() {`
+    `return browserify({`
+            `basedir: '.',`
+            `debug: true,`
+            `entries: 'content-script/boot.ts'`
+        `})`
+        `.plugin(tsify)`
+        `.bundle()`
+        `.pipe(source('content-script.js'))`
+        `.pipe(buffer())`
+        `.pipe(sourcemaps.init({loadMaps: true}))`
+        `.pipe(uglify())`
+        `.pipe(sourcemaps.write('./'))`
+        `.pipe(gulp.dest('./dist/'));`
+`});`
+`gulp.task('default', ['ng-build', 'content-script']);`
+
 
 `gulp.task('copy', ['html', 'css', 'js']);`
 
