@@ -1,4 +1,12 @@
-automating tasks with gulp:
+**automating tasks with gulp:**
 
 
 `npm install -g gulp`
+
+**There are three main commands Gulp provides:**
+
+`gulp.task — defines a new task giving it a name, an array of dependencies and a callback function, which will be called when the task is run.`
+
+`gulp.src — sets the source folder where files are located.`
+
+`gulp.dest — sets the destination folder where files will be placed.`
