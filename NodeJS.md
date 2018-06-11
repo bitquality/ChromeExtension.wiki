@@ -10,3 +10,5 @@
 `gulp.src — sets the source folder where files are located.`
 
 `gulp.dest — sets the destination folder where files will be placed.`
+
+The .pipe method is a default method in Node.js, to copy files from one directory to another.
