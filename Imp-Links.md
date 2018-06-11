@@ -7,6 +7,8 @@ observable:
 
 ****** https://github.com/jhades/angular2-rxjs-observable-data-services/blob/master/src/state/TodoStore.ts
 
+https://blog.angular-university.io/how-to-build-angular2-apps-using-rxjs-observable-data-services-pitfalls-to-avoid/
+
 https://stackoverflow.com/questions/42798236/angular2-how-to-update-an-item-inside-an-observable-collection
 
 https://stackoverflow.com/questions/40565209/angular2-service-exposing-an-observable-collection-that-updates-every-second
