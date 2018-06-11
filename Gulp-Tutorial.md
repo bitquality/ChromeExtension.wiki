@@ -88,3 +88,41 @@ clean-ts: Used to remove all generated JavaScript files and source map files.
 watch: Watches the folder where your TypeScript code lives and triggers the ts-lint, compile-ts, and gen-ts-refs tasks as files changes are detected.
 
 `default`: The default Grunt task that will trigger the other tasks to run. This task can be run by typing gulp at the command-line when you’re within the typescriptDemo folder.
+
+
+The gulp api is incredibly light containing 4 top level functions. They are
+
+`gulp.task`
+
+`gulp.src`
+
+`gulp.dest`
+
+`gulp.watch`
+
+gulp.task defines your tasks. Its arguments are name, deps and fn.
+
+Where name is a string, deps is an array of task names, and fn is the function that performs your task. Deps is optional so gulp.task in it's two forms are:
+
+
+`gulp.task('mytask', function() {`
+  `//do stuff`
+`});`
+
+`gulp.task('dependenttask', ['mytask'], function() {`
+  `//do stuff after 'mytask' is done.`
+`});`
+
+
+gulp.src points to the files we want to use. It's parameters are globs and an optional options object. It uses .pipe for chaining it's output into other plugins.
+
+gulp.dest points to the output folder we want to write files to.
+
+gulp.src and gulp.dest used to simply copy files looks like:
+
+
+`gulp.task('copyHtml', function() {`
+  `// copy any html files in source/ to public/`
+  `gulp.src('source/*.html').pipe(gulp.dest('public'));`
+`});`
+
