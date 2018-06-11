@@ -3,6 +3,11 @@ Free website builder:
 https://mobirise.com/_l/bootstrap-website-builder/?gclid=EAIaIQobChMIwMu2p63M2wIVhL7ACh0JbQ_KEAEYASAAEgLiwvD_BwE
 
 
+observable:
+
+https://stackoverflow.com/questions/42798236/angular2-how-to-update-an-item-inside-an-observable-collection
+
+
 css tricks opacity:
 
 dropdown button : https://www.w3schools.com/howto/howto_js_dropdown.asp
