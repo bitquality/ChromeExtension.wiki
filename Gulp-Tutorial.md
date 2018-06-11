@@ -1,3 +1,9 @@
+https://andy-carter.com/blog/a-beginners-guide-to-the-task-runner-gulp
+
+https://scotch.io/tutorials/automate-your-tasks-easily-with-gulp-js
+
+https://semaphoreci.com/community/tutorials/getting-started-with-gulp-js
+
 **automating tasks with gulp:**
 
 
