@@ -2,6 +2,9 @@ css tricks opacity:
 
 https://css-tricks.com/manipulating-pixels-using-canvas/
 
+true height or width: https://www.w3schools.com/css/css_boxmodel.asp 
+
+
 TreeView Sample:
 
 https://codepen.io/anikey99/pen/GJLdrZ
