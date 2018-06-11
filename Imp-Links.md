@@ -67,10 +67,27 @@ https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_modal2
  
 Observable:
 
+***** https://stackblitz.com/edit/angular-fh1kyp?file=src%2Fapp%2Ftodo%2Ftodo.component.ts
+
 https://coryrylan.com/blog/angular-observable-data-services
 
 https://angularfirebase.com/lessons/sharing-data-between-angular-components-four-methods/
  
+https://stackoverflow.com/questions/39494058/behaviorsubject-vs-observable
+
+https://github.com/bitquality/ChromeExtension/wiki/Imp-Links/_edit
+
+https://thinkster.io/tutorials/learn-rxjs-observables/using-behaviorsubject-for-values-that-change-over-time
+
+https://embed.plnkr.co/tcPMDM/
+
+https://www.arroyolabs.com/2018/01/a-real-world-example-of-an-angular-observable/
+
+http://jasonwatmore.com/post/2016/12/01/angular-2-communicating-between-components-with-observable-subject
+
+https://coryrylan.com/blog/angular-observable-data-services
+
+
 CRUD operations with service:
  
 http://www.dotnetmob.com/angular-5-tutorial/angular-5-with-web-api-crud-application/ *****
