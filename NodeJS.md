@@ -18,8 +18,11 @@ The .pipe method is a default method in Node.js, to copy files from one director
 **gulpfile.js**:
 
 `var gulp = require('gulp');`
+
 `gulp.task('default', function () {`
+
   `console.log('Hello World!');`
+
 `});`
 
 
