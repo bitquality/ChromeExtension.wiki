@@ -54,6 +54,9 @@ http://dev.mariachi.com.br/europel/
  
 Data table 
 
+***** https://stackoverflow.com/questions/48186828/mat-table-is-not-displaying-data-on-ngonit-but-after-refresh-its-displaying
+
+
 ***** https://plnkr.co/edit/r5PMFprgoWbzmFPTK3xN?p=preview
 
 ***** https://stackoverflow.com/questions/45392622/how-do-i-connect-my-md-table-cdk-data-table-to-a-service-to-be-used-as-the-dat
