@@ -8,6 +8,9 @@ Message to Component:
 
 ***** https://embed.plnkr.co/quI0fX/
 
+https://yakovfain.com/2017/08/30/rxjs-essentials-part-2-map-filter-reduce/
+
+
 observable:
 
 ***** https://stackoverflow.com/questions/39895805/angular-2-trying-to-implement-observables-in-services?rq=1
