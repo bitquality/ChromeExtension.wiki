@@ -155,3 +155,5 @@ Modal Dialog Service:
 https://embed.plnkr.co/MB6NnzfhicMyAiMJy6YM/
 
 https://stackoverflow.com/questions/34513558/angular-2-0-and-modal-dialog
+
+https://embed.plnkr.co/7kqyiW97CI696Ixn020g/
