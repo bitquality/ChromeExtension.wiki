@@ -149,3 +149,9 @@ ng g s services/backendApi --module=services/services.module
 https://www.red-gate.com/simple-talk/dotnet/software-tools/developing-google-chrome-extension-using-angular-4/
 
 https://www.sitepoint.com/chrome-extension-angular-2/
+
+Modal Dialog Service:
+
+https://embed.plnkr.co/MB6NnzfhicMyAiMJy6YM/
+
+https://stackoverflow.com/questions/34513558/angular-2-0-and-modal-dialog
