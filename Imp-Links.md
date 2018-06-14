@@ -143,3 +143,9 @@ Edit
 It is possible to provide to a feature module, as well, you must give it the path to the module you would like.
 
 ng g s services/backendApi --module=services/services.module
+
+**Chrome Extension with TypeScript:**
+
+https://www.red-gate.com/simple-talk/dotnet/software-tools/developing-google-chrome-extension-using-angular-4/
+
+https://www.sitepoint.com/chrome-extension-angular-2/
