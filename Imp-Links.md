@@ -161,3 +161,10 @@ https://embed.plnkr.co/7kqyiW97CI696Ixn020g/
 **Storage**:
 
 https://gist.github.com/Digiman/9fc2640b84bbe5162cf1
+
+**Enable and View on mouse enter:**
+
+Google chrom extension TODO List 
+Google chats for NEw TEst button placement
+
+https://stackoverflow.com/questions/26632713/show-delete-button-on-right-side-of-bootstrap-row-on-hover
