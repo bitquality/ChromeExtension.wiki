@@ -150,6 +150,8 @@ https://www.red-gate.com/simple-talk/dotnet/software-tools/developing-google-chr
 
 https://www.sitepoint.com/chrome-extension-angular-2/
 
+https://github.com/chibat/chrome-extension-typescript-starter
+
 Modal Dialog Service:
 
 https://embed.plnkr.co/MB6NnzfhicMyAiMJy6YM/
