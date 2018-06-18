@@ -171,3 +171,9 @@ Google chrom extension TODO List ,
 Google chats for NEw TEst button placement
 
 https://stackoverflow.com/questions/26632713/show-delete-button-on-right-side-of-bootstrap-row-on-hover
+
+UI:
+
+Show edit and delete on hover:
+
+***** https://www.sitepoint.com/chrome-extension-angular-2/
