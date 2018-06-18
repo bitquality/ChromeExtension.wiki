@@ -55,6 +55,8 @@ ChromeExtension TypeScript:
 
 https://github.com/dimkir/chrome-extension-typescript
 
+https://www.sitepoint.com/chrome-extension-angular-2/
+
 Company portal:
  
 http://dev.mariachi.com.br/europel/
