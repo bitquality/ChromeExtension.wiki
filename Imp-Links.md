@@ -53,7 +53,6 @@ https://stackoverflow.com/questions/35297600/typescript-tsconfig-output-files-in
 
 ChromeExtension TypeScript:
 
-https://github.com/dimkir/chrome-extension-typescript
 
 https://www.sitepoint.com/chrome-extension-angular-2/
 
@@ -85,7 +84,6 @@ https://github.com/angular/material2/issues/5917
 
 https://stackoverflow.com/questions/49733172/angular-material-triggering-table-data-refresh
  
-https://www.sitepoint.com/chrome-extension-angular-2/
  
 vertical menu on left
  
@@ -153,6 +151,9 @@ https://www.red-gate.com/simple-talk/dotnet/software-tools/developing-google-chr
 https://www.sitepoint.com/chrome-extension-angular-2/
 
 https://github.com/chibat/chrome-extension-typescript-starter
+
+https://github.com/dimkir/chrome-extension-typescript
+
 
 Modal Dialog Service:
 
