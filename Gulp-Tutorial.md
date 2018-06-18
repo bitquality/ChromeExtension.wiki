@@ -1,3 +1,11 @@
+# TypeScript to js Gulp:
+
+https://www.red-gate.com/simple-talk/dotnet/software-tools/developing-google-chrome-extension-using-angular-4/
+
+https://github.com/jakubkaczmarek/ng-chrome-extension
+
+
+
 ***** example https://gist.github.com/spboyer/6d0f1eec32d8446f9138
 
 https://gist.github.com/spboyer/6d0f1eec32d8446f9138
