@@ -180,3 +180,9 @@ https://stackoverflow.com/questions/26632713/show-delete-button-on-right-side-of
 Show edit and delete on hover:
 
 ***** https://www.sitepoint.com/chrome-extension-angular-2/
+
+**Routing**:
+
+https://medium.com/codingthesmartway-com-blog/angular-2-routing-with-modules-dd9e25bdd651
+
+
