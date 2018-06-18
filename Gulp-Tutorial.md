@@ -4,7 +4,7 @@
 
 ***** https://github.com/jakubkaczmarek/ng-chrome-extension
 
-
+**gulp basics:**
 
 ***** example https://gist.github.com/spboyer/6d0f1eec32d8446f9138
 
