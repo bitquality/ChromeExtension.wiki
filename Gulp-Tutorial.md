@@ -1,4 +1,4 @@
-# TypeScript to js Gulp:
+**TypeScript to js Gulp:**
 
 https://www.red-gate.com/simple-talk/dotnet/software-tools/developing-google-chrome-extension-using-angular-4/
 
