@@ -195,6 +195,8 @@ https://stackoverflow.com/questions/39601784/angular-2-use-component-from-anothe
 
 https://angular-2-training-book.rangle.io/handout/advanced-components/access_child_components.html
 
+https://stackoverflow.com/questions/37618222/how-do-i-dynamically-inject-an-angular2-sub-component-via-typescript-code *****
+
 **webpack:**
 
 https://marcobotto.com/blog/compiling-and-bundling-typescript-libraries-with-webpack/
