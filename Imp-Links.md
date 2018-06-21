@@ -199,6 +199,8 @@ https://stackoverflow.com/questions/37618222/how-do-i-dynamically-inject-an-angu
 
 https://stackoverflow.com/questions/38236313/angular2-inject-external-component-into-other-component-via-directive-not-worki *****
 
+https://stackoverflow.com/questions/39601784/angular-2-use-component-from-another-module
+
 **webpack:**
 
 https://marcobotto.com/blog/compiling-and-bundling-typescript-libraries-with-webpack/
