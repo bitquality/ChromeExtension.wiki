@@ -197,6 +197,8 @@ https://angular-2-training-book.rangle.io/handout/advanced-components/access_chi
 
 https://stackoverflow.com/questions/37618222/how-do-i-dynamically-inject-an-angular2-sub-component-via-typescript-code *****
 
+https://stackoverflow.com/questions/38236313/angular2-inject-external-component-into-other-component-via-directive-not-worki *****
+
 **webpack:**
 
 https://marcobotto.com/blog/compiling-and-bundling-typescript-libraries-with-webpack/
