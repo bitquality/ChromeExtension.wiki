@@ -189,8 +189,9 @@ https://medium.com/codingthesmartway-com-blog/angular-2-routing-with-modules-dd9
 
 https://stackoverflow.com/questions/36456564/angular-2-call-existing-component-from-another-component *****
 
-**webpack:**
+https://stackoverflow.com/questions/34803565/how-to-send-a-value-from-one-component-to-another ****
 
+**webpack:**
 
 https://marcobotto.com/blog/compiling-and-bundling-typescript-libraries-with-webpack/
  
