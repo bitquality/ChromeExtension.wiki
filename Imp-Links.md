@@ -185,4 +185,12 @@ Show edit and delete on hover:
 
 https://medium.com/codingthesmartway-com-blog/angular-2-routing-with-modules-dd9e25bdd651
 
+**Inject Component in another component:**
 
+https://stackoverflow.com/questions/36456564/angular-2-call-existing-component-from-another-component *****
+
+**webpack:**
+
+
+https://marcobotto.com/blog/compiling-and-bundling-typescript-libraries-with-webpack/
+ 
