@@ -191,6 +191,8 @@ https://stackoverflow.com/questions/36456564/angular-2-call-existing-component-f
 
 https://stackoverflow.com/questions/34803565/how-to-send-a-value-from-one-component-to-another ****
 
+https://stackoverflow.com/questions/39601784/angular-2-use-component-from-another-module *****
+
 https://angular-2-training-book.rangle.io/handout/advanced-components/access_child_components.html
 
 **webpack:**
