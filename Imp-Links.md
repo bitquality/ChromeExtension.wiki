@@ -188,6 +188,8 @@ https://medium.com/codingthesmartway-com-blog/angular-2-routing-with-modules-dd9
 
 **Inject Component in another component:**
 
+https://angular.io/tutorial/toh-pt3 *****
+
 https://medium.com/@DenysVuika/dynamic-content-in-angular-2-3c85023d9c36
 
 https://stackoverflow.com/questions/36456564/angular-2-call-existing-component-from-another-component *****
