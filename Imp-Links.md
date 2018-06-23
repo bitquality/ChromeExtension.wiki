@@ -210,3 +210,6 @@ https://stackoverflow.com/questions/39601784/angular-2-use-component-from-anothe
 
 https://marcobotto.com/blog/compiling-and-bundling-typescript-libraries-with-webpack/
  
+**this **keyword:
+
+https://stackoverflow.com/questions/3076010/accessing-class-member-variables-inside-an-event-handler-in-javascript
