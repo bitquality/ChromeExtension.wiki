@@ -223,3 +223,5 @@ ng-template:
 https://stackoverflow.com/questions/34461489/is-it-possible-to-reuse-ng-content-ng-content-in-component-template-angular
 
 https://medium.com/claritydesignsystem/ng-content-the-hidden-docs-96a29d70d11b *****
+
+https://blog.angular-university.io/angular-ng-template-ng-container-ngtemplateoutlet/*****
