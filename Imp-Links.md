@@ -217,3 +217,7 @@ https://marcobotto.com/blog/compiling-and-bundling-typescript-libraries-with-web
 **this **keyword:
 
 https://stackoverflow.com/questions/3076010/accessing-class-member-variables-inside-an-event-handler-in-javascript
+
+ng-template:
+
+https://stackoverflow.com/questions/34461489/is-it-possible-to-reuse-ng-content-ng-content-in-component-template-angular
