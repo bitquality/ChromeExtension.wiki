@@ -2,6 +2,10 @@ Free website builder:
 
 https://mobirise.com/_l/bootstrap-website-builder/?gclid=EAIaIQobChMIwMu2p63M2wIVhL7ACh0JbQ_KEAEYASAAEgLiwvD_BwE
 
+Free icons:
+
+https://fontawesome.com/?from=io
+
 Message to Component: 
 
 ***** http://jasonwatmore.com/post/2016/12/01/angular-2-communicating-between-components-with-observable-subject
