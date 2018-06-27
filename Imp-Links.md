@@ -231,3 +231,5 @@ https://stackoverflow.com/questions/44699469/how-to-use-multiple-ng-content-in-t
 https://blog.angular-university.io/angular-ng-content/ 
 
 https://medium.com/claritydesignsystem/ng-content-the-hidden-docs-96a29d70d11b
+
+https://stackoverflow.com/questions/41593973/how-to-conditionally-wrap-a-div-around-ng-content?noredirect=1&lq=1
