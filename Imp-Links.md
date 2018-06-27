@@ -227,3 +227,5 @@ https://medium.com/claritydesignsystem/ng-content-the-hidden-docs-96a29d70d11b *
 https://blog.angular-university.io/angular-ng-template-ng-container-ngtemplateoutlet/*****
 
 https://stackoverflow.com/questions/44699469/how-to-use-multiple-ng-content-in-the-same-component-in-angular-2 *****
+
+https://blog.angular-university.io/angular-ng-content/ 
