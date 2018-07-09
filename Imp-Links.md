@@ -246,4 +246,6 @@ mat controls: (tabs){
 
 https://www.barbarianmeetscoding.com/blog/2017/02/08/building-beautiful-web-apps-with-angular-material-part-ii/
 
+https://stackblitz.com/edit/angular-6ejrbj-pntnzz?file=app%2Ftable-selection-example.css
+
 }
