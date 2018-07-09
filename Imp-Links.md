@@ -241,3 +241,9 @@ https://medium.com/claritydesignsystem/ng-content-the-hidden-docs-96a29d70d11b
 https://scotch.io/tutorials/angular-2-transclusion-using-ng-content
 
 https://stackoverflow.com/questions/41593973/how-to-conditionally-wrap-a-div-around-ng-content?noredirect=1&lq=1
+
+mat controls: (tabs){
+
+https://www.barbarianmeetscoding.com/blog/2017/02/08/building-beautiful-web-apps-with-angular-material-part-ii/
+
+}
