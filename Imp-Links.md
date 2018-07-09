@@ -255,3 +255,7 @@ https://plnkr.co/edit/kJF4NNCrFLRu4g4pFwRc?p=preview
 https://github.com/angular/material2/issues/6058
 
 }
+
+**LocalStorage**:
+
+https://www.html5rocks.com/en/tutorials/webdatabase/todo/
