@@ -252,4 +252,6 @@ https://plnkr.co/edit/tzb09J?p=preview
 
 https://plnkr.co/edit/kJF4NNCrFLRu4g4pFwRc?p=preview
 
+https://github.com/angular/material2/issues/6058
+
 }
