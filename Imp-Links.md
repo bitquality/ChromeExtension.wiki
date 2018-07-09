@@ -259,3 +259,5 @@ https://github.com/angular/material2/issues/6058
 **LocalStorage**:
 
 https://www.html5rocks.com/en/tutorials/webdatabase/todo/
+
+https://stackoverflow.com/questions/5364062/how-can-i-save-information-locally-in-my-chrome-extension
