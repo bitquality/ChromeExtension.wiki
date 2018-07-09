@@ -276,7 +276,7 @@ https://developers.google.com/web/ilt/pwa/working-with-indexeddb *****
 
 https://gist.github.com/BigstickCarpet/a0d6389a5d0e3a24814b
 
-https://visualstudiomagazine.com/articles/2016/09/01/working-with-indexeddb.aspx ***** *
+https://visualstudiomagazine.com/articles/2016/09/01/working-with-indexeddb.aspx ***** *****
 
 https://gist.github.com/uesteibar/bb64b2758d806944aee5 *****
 
