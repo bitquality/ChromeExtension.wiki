@@ -273,3 +273,5 @@ https://developer.chrome.com/apps/offline_apps
 https://www.html5rocks.com/en/tutorials/offline/storage/ *****
 
 https://developers.google.com/web/ilt/pwa/working-with-indexeddb *****
+
+https://gist.github.com/BigstickCarpet/a0d6389a5d0e3a24814b
