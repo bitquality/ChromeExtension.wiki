@@ -279,3 +279,5 @@ https://gist.github.com/BigstickCarpet/a0d6389a5d0e3a24814b
 https://visualstudiomagazine.com/articles/2016/09/01/working-with-indexeddb.aspx ***** *
 
 https://gist.github.com/uesteibar/bb64b2758d806944aee5 *****
+
+https://binary-studio.com/2015/06/15/indexed-db-part-iii/ *****
