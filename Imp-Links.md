@@ -272,4 +272,4 @@ https://developer.chrome.com/apps/offline_apps
 
 https://www.html5rocks.com/en/tutorials/offline/storage/ *****
 
-https://developers.google.com/web/ilt/pwa/working-with-indexeddb
+https://developers.google.com/web/ilt/pwa/working-with-indexeddb *****
