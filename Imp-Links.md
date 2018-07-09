@@ -269,3 +269,5 @@ https://www.c-sharpcorner.com/UploadFile/jj12345678910/a-simple-localstorage-dem
 https://www.html5rocks.com/en/tutorials/offline/storage/
 
 https://developer.chrome.com/apps/offline_apps
+
+https://www.html5rocks.com/en/tutorials/offline/storage/ *****
