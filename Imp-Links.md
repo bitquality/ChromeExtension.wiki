@@ -289,3 +289,5 @@ https://www.codeproject.com/Articles/1226967/CRUD-Operations-with-IndexedDB-Part
 https://stackoverflow.com/questions/47268374/typescript-and-idb-library-for-using-indexeddb-guidance-needed ***
 
 https://github.com/VelinGeorgiev/Angular2-Typescript-IndexedDb-Service/blob/master/example/app/indexed.db.service.ts ***** *****
+
+https://blogs.msdn.microsoft.com/wushuai/2017/11/19/access-azure-cosmosdb-in-typescript/ ***** *****
