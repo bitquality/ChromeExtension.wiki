@@ -286,4 +286,6 @@ https://binary-studio.com/2015/06/15/indexed-db-part-iii/ *****
 
 https://www.codeproject.com/Articles/1226967/CRUD-Operations-with-IndexedDB-Part-Creating-and-C ****
 
-https://stackoverflow.com/questions/47268374/typescript-and-idb-library-for-using-indexeddb-guidance-needed *****
+https://stackoverflow.com/questions/47268374/typescript-and-idb-library-for-using-indexeddb-guidance-needed ***
+
+https://github.com/VelinGeorgiev/Angular2-Typescript-IndexedDb-Service/blob/master/indexed.db.service.js ****
