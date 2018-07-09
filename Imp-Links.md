@@ -265,3 +265,5 @@ https://stackoverflow.com/questions/5364062/how-can-i-save-information-locally-i
 https://www.c-sharpcorner.com/UploadFile/jj12345678910/a-simple-localstorage-demo-using-angularjs-and-html-5/
 
 https://www.c-sharpcorner.com/UploadFile/jj12345678910/a-simple-localstorage-demo-using-angularjs-and-html-5/
+
+https://www.html5rocks.com/en/tutorials/offline/storage/
