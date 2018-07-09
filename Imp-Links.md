@@ -248,4 +248,6 @@ https://www.barbarianmeetscoding.com/blog/2017/02/08/building-beautiful-web-apps
 
 https://stackblitz.com/edit/angular-6ejrbj-pntnzz?file=app%2Ftable-selection-example.css
 
+https://plnkr.co/edit/tzb09J?p=preview
+
 }
