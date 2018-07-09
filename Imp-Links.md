@@ -278,7 +278,7 @@ https://gist.github.com/BigstickCarpet/a0d6389a5d0e3a24814b
 
 https://visualstudiomagazine.com/articles/2016/09/01/working-with-indexeddb.aspx ***** *****
 
-https://eapyl.github.io/article/Use-WebSQL-and-IndexedDB-in-Typescript-25-November-2016.html ***** *****
+https://eapyl.github.io/article/Use-WebSQL-and-IndexedDB-in-Typescript-25-November-2016.html ***** ****
 
 https://gist.github.com/uesteibar/bb64b2758d806944aee5 *****
 
@@ -288,4 +288,4 @@ https://www.codeproject.com/Articles/1226967/CRUD-Operations-with-IndexedDB-Part
 
 https://stackoverflow.com/questions/47268374/typescript-and-idb-library-for-using-indexeddb-guidance-needed ***
 
-https://github.com/VelinGeorgiev/Angular2-Typescript-IndexedDb-Service/blob/master/indexed.db.service.js ****
+https://github.com/VelinGeorgiev/Angular2-Typescript-IndexedDb-Service/blob/master/example/app/indexed.db.service.ts ***** *****
