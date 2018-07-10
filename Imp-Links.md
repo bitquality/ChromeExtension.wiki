@@ -254,6 +254,7 @@ https://plnkr.co/edit/kJF4NNCrFLRu4g4pFwRc?p=preview
 
 https://github.com/angular/material2/issues/6058
 
+https://www.gurustop.net/blog/2016/05/24/how-to-use-typescript-enum-with-angular2/ *****
 }
 
 **LocalStorage**:
