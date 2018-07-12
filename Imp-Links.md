@@ -246,6 +246,8 @@ mat controls: (tabs) {
 
 https://stackoverflow.com/questions/48986419/how-to-show-the-dynamic-table-with-dropdown-in-angular-and-how-to-push-each-row *****
 
+https://embed.plnkr.co/WKlClMq39ZOUBaQ7NhKx/ ***
+
 https://stackoverflow.com/questions/41074687/dynamically-create-table-of-object-in-angular-2 *****
 
 https://stackoverflow.com/a/49872610/1360087 *****
