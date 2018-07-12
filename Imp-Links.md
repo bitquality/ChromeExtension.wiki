@@ -242,7 +242,9 @@ https://scotch.io/tutorials/angular-2-transclusion-using-ng-content
 
 https://stackoverflow.com/questions/41593973/how-to-conditionally-wrap-a-div-around-ng-content?noredirect=1&lq=1
 
-mat controls: (tabs){
+mat controls: (tabs) {
+
+https://stackoverflow.com/questions/48986419/how-to-show-the-dynamic-table-with-dropdown-in-angular-and-how-to-push-each-row *****
 
 https://www.barbarianmeetscoding.com/blog/2017/02/08/building-beautiful-web-apps-with-angular-material-part-ii/
 
@@ -255,6 +257,7 @@ https://plnkr.co/edit/kJF4NNCrFLRu4g4pFwRc?p=preview
 https://github.com/angular/material2/issues/6058
 
 https://www.gurustop.net/blog/2016/05/24/how-to-use-typescript-enum-with-angular2/ *****
+
 }
 
 **LocalStorage**:
