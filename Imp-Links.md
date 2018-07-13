@@ -249,6 +249,8 @@ https://stackoverflow.com/questions/41593973/how-to-conditionally-wrap-a-div-aro
 
 mat controls: (tabs) {
 
+https://stackoverflow.com/questions/44187153/vertical-table-with-dynamic-data ***** **
+
 https://stackoverflow.com/questions/48986419/how-to-show-the-dynamic-table-with-dropdown-in-angular-and-how-to-push-each-row *****
 
 https://stackoverflow.com/questions/40525417/dynamic-table-creation-with-ng-repeat-in-angularjs ***
