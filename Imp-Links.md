@@ -251,6 +251,8 @@ mat controls: (tabs) {
 
 https://stackoverflow.com/questions/48986419/how-to-show-the-dynamic-table-with-dropdown-in-angular-and-how-to-push-each-row *****
 
+https://stackoverflow.com/questions/40525417/dynamic-table-creation-with-ng-repeat-in-angularjs ***
+
 https://embed.plnkr.co/WKlClMq39ZOUBaQ7NhKx/ ***
 
 https://stackoverflow.com/questions/41074687/dynamically-create-table-of-object-in-angular-2 *****
@@ -306,3 +308,5 @@ https://stackoverflow.com/questions/47268374/typescript-and-idb-library-for-usin
 https://github.com/VelinGeorgiev/Angular2-Typescript-IndexedDb-Service/blob/master/example/app/indexed.db.service.ts ***** *****
 
 https://blogs.msdn.microsoft.com/wushuai/2017/11/19/access-azure-cosmosdb-in-typescript/ ***** *****
+
+
