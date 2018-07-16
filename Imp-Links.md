@@ -366,4 +366,4 @@ https://stackblitz.com/edit/angular-5-generic-data-table-mzro7w?file=app%2Fheade
 
 Ng-Directive:
 
-https://toddmotto.com/angular-ngfor-template-element#ng-template-element
+https://toddmotto.com/angular-ngfor-template-element#ng-template-element ***** ***
