@@ -312,3 +312,6 @@ https://github.com/VelinGeorgiev/Angular2-Typescript-IndexedDb-Service/blob/mast
 https://blogs.msdn.microsoft.com/wushuai/2017/11/19/access-azure-cosmosdb-in-typescript/ ***** *****
 
 
+**table and database sql mapping:**
+
+https://stackoverflow.com/questions/45219813/angular-2-how-to-assign-an-array-of-json-response-using-observable-and-map-in-ty *****
