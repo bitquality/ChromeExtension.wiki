@@ -357,3 +357,8 @@ http://www.syntaxsuccess.com/angular-2-samples/#/demo/spreadsheet
 **display Table vertically:**
 
 https://toddmotto.com/angular-ngfor-template-element
+
+
+Sample Demo App:
+
+https://stackblitz.com/edit/angular-5-generic-data-table-mzro7w?file=app%2Fheader%2Fheader.component.html
