@@ -354,3 +354,6 @@ Virtual Excel Spreadsheet and Few More Demos:
 
 http://www.syntaxsuccess.com/angular-2-samples/#/demo/spreadsheet
 
+**display Table vertically:**
+
+https://toddmotto.com/angular-ngfor-template-element
