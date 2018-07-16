@@ -173,7 +173,7 @@ https://github.com/dimkir/chrome-extension-typescript
 
 Modal Dialog Service:
 
-https://embed.plnkr.co/MB6NnzfhicMyAiMJy6YM/
+https://embed.plnkr.co/MB6NnzfhicMyAiMJy6YM/ *****
 
 https://stackoverflow.com/questions/34513558/angular-2-0-and-modal-dialog
 
