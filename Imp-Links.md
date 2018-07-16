@@ -323,3 +323,8 @@ https://stackoverflow.com/questions/38421551/joining-flattened-data *****
 **constants:**
 
 https://stackoverflow.com/questions/41643808/how-to-use-typescript-to-map-database-schema-and-models
+
+
+**Subscribe to relational data changes:**
+
+https://stackoverflow.com/questions/38421551/joining-flattened-data *****
