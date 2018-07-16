@@ -173,7 +173,9 @@ https://github.com/dimkir/chrome-extension-typescript
 
 Modal Dialog Service:
 
-https://embed.plnkr.co/MB6NnzfhicMyAiMJy6YM/ *****
+https://embed.plnkr.co/MB6NnzfhicMyAiMJy6YM/ 
+
+https://material.angular.io/components/dialog/overview *****
 
 https://stackoverflow.com/questions/43533463/how-to-create-a-modal-popup-that-is-compatible-with-angular-4 **** **
 
