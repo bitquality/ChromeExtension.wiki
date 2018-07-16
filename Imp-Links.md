@@ -362,3 +362,8 @@ https://toddmotto.com/angular-ngfor-template-element
 Sample Demo App:
 
 https://stackblitz.com/edit/angular-5-generic-data-table-mzro7w?file=app%2Fheader%2Fheader.component.html
+
+
+Ng-Directive:
+
+https://toddmotto.com/angular-ngfor-template-element#ng-template-element
