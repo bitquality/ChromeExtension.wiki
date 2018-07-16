@@ -316,6 +316,8 @@ https://blogs.msdn.microsoft.com/wushuai/2017/11/19/access-azure-cosmosdb-in-typ
 
 https://stackoverflow.com/questions/45219813/angular-2-how-to-assign-an-array-of-json-response-using-observable-and-map-in-ty *****
 
+https://stackoverflow.com/questions/38421551/joining-flattened-data *****
+
 **constants:**
 
 https://stackoverflow.com/questions/41643808/how-to-use-typescript-to-map-database-schema-and-models
