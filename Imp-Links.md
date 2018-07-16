@@ -175,6 +175,8 @@ Modal Dialog Service:
 
 https://embed.plnkr.co/MB6NnzfhicMyAiMJy6YM/ *****
 
+https://stackoverflow.com/questions/43533463/how-to-create-a-modal-popup-that-is-compatible-with-angular-4 **** **
+
 https://stackoverflow.com/questions/34513558/angular-2-0-and-modal-dialog
 
 https://embed.plnkr.co/7kqyiW97CI696Ixn020g/
