@@ -328,3 +328,8 @@ https://stackoverflow.com/questions/41643808/how-to-use-typescript-to-map-databa
 **Subscribe to relational data changes:**
 
 https://stackoverflow.com/questions/38421551/joining-flattened-data *****
+
+
+subscribe event emit callback:
+
+https://stackoverflow.com/questions/35540493/angular2-subscribe-to-service-variable-changes
