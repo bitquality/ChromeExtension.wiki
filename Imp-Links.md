@@ -273,6 +273,8 @@ https://github.com/angular/material2/issues/6058
 
 https://www.gurustop.net/blog/2016/05/24/how-to-use-typescript-enum-with-angular2/ *****
 
+https://stackoverflow.com/questions/39984247/how-do-i-add-client-side-attributes-to-items-in-a-firebaselistobservable
+
 }
 
 **LocalStorage**:
