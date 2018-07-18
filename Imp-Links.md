@@ -367,3 +367,7 @@ https://stackblitz.com/edit/angular-5-generic-data-table-mzro7w?file=app%2Fheade
 Ng-Directive:
 
 https://toddmotto.com/angular-ngfor-template-element#ng-template-element ***** ***
+
+Map Class Object with Enum to HTML 👍 
+
+https://stackoverflow.com/questions/37968712/angular-2-setting-selected-value-on-dropdown-list
