@@ -375,3 +375,7 @@ https://stackoverflow.com/questions/37968712/angular-2-setting-selected-value-on
 ngModel with Pipes:
 
 https://stackoverflow.com/questions/39642882/using-pipes-within-ngmodel-on-input-elements-in-angular *****
+
+footer header position sample:
+
+https://catodigital.slack.com/?redir=%2Ffiles-pri%2FT3RB4NQAE-FBUQ8KH0F%2F00_580_trommelwagen__5738_.jpg
