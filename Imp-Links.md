@@ -378,6 +378,9 @@ https://stackoverflow.com/questions/39642882/using-pipes-within-ngmodel-on-input
 
 https://stackoverflow.com/questions/35750059/select-based-on-enum-in-angular2
 
+https://stackoverflow.com/questions/35924556/angular-2-custom-pipe-not-updating-until-object-saved
+
+
 footer header position sample:
 
 https://catodigital.slack.com/?redir=%2Ffiles-pri%2FT3RB4NQAE-FBUQ8KH0F%2F00_580_trommelwagen__5738_.jpg
