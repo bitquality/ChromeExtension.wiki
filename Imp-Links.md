@@ -371,3 +371,7 @@ https://toddmotto.com/angular-ngfor-template-element#ng-template-element ***** *
 Map Class Object with Enum to HTML 👍 
 
 https://stackoverflow.com/questions/37968712/angular-2-setting-selected-value-on-dropdown-list
+
+ngModel with Pipes:
+
+https://stackoverflow.com/questions/39642882/using-pipes-within-ngmodel-on-input-elements-in-angular
