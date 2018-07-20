@@ -380,6 +380,7 @@ https://stackoverflow.com/questions/35750059/select-based-on-enum-in-angular2
 
 https://stackoverflow.com/questions/35924556/angular-2-custom-pipe-not-updating-until-object-saved
 
+https://stackoverflow.com/questions/43903849/angular-2-how-to-use-pipes-on-input-field-in-case-of-two-way-binding
 
 footer header position sample:
 
