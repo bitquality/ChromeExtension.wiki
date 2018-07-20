@@ -376,6 +376,8 @@ ngModel with Pipes:
 
 https://stackoverflow.com/questions/39642882/using-pipes-within-ngmodel-on-input-elements-in-angular *****
 
+https://stackoverflow.com/questions/35750059/select-based-on-enum-in-angular2
+
 footer header position sample:
 
 https://catodigital.slack.com/?redir=%2Ffiles-pri%2FT3RB4NQAE-FBUQ8KH0F%2F00_580_trommelwagen__5738_.jpg
