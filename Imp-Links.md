@@ -374,4 +374,4 @@ https://stackoverflow.com/questions/37968712/angular-2-setting-selected-value-on
 
 ngModel with Pipes:
 
-https://stackoverflow.com/questions/39642882/using-pipes-within-ngmodel-on-input-elements-in-angular
+https://stackoverflow.com/questions/39642882/using-pipes-within-ngmodel-on-input-elements-in-angular *****
