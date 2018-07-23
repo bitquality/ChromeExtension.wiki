@@ -397,3 +397,5 @@ https://blog.thoughtram.io/angular/2016/10/13/two-way-data-binding-in-angular-2.
 https://medium.com/@preethi.s/angular-custom-two-way-data-binding-3e618309d6c7
 
 https://angular.io/guide/template-syntax *****
+
+https://stackoverflow.com/questions/38097472/radio-button-for-boolean-property *****
