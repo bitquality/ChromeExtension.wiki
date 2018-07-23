@@ -391,3 +391,5 @@ https://plnkr.co/edit/0CQVXl1Y9UsDp5TCszSk?p=preview
 **Two Way Binding:**
 
 https://angular-2-training-book.rangle.io/handout/components/app_structure/two_way_data_binding.html *****
+
+https://blog.thoughtram.io/angular/2016/10/13/two-way-data-binding-in-angular-2.html ****
