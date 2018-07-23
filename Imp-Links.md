@@ -395,3 +395,5 @@ https://angular-2-training-book.rangle.io/handout/components/app_structure/two_w
 https://blog.thoughtram.io/angular/2016/10/13/two-way-data-binding-in-angular-2.html ****
 
 https://medium.com/@preethi.s/angular-custom-two-way-data-binding-3e618309d6c7
+
+https://angular.io/guide/template-syntax *****
