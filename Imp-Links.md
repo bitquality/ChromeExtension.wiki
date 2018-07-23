@@ -401,3 +401,5 @@ https://angular.io/guide/template-syntax *****
 https://stackoverflow.com/questions/38097472/radio-button-for-boolean-property *****
 
 https://juristr.com/blog/2016/11/ng2-binding-radiobutton-lists/ ***** **
+
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/radio **** *
