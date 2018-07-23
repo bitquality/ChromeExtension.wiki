@@ -385,3 +385,5 @@ https://stackoverflow.com/questions/43903849/angular-2-how-to-use-pipes-on-input
 footer header position sample:
 
 https://catodigital.slack.com/?redir=%2Ffiles-pri%2FT3RB4NQAE-FBUQ8KH0F%2F00_580_trommelwagen__5738_.jpg
+
+https://plnkr.co/edit/0CQVXl1Y9UsDp5TCszSk?p=preview
