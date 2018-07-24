@@ -46,6 +46,8 @@ https://stackoverflow.com/questions/40565209/angular2-service-exposing-an-observ
 
 css tricks opacity:
 
+https://www.w3schools.com/css/css3_box-sizing.asp *****
+
 dropdown button : https://www.w3schools.com/howto/howto_js_dropdown.asp
 
 https://css-tricks.com/manipulating-pixels-using-canvas/
