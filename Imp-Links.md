@@ -415,3 +415,5 @@ https://coderwall.com/p/ybbopq/use-ng-value-for-ng-model-with-boolean-values ***
 https://stackoverflow.com/questions/36802522/angular-2-ngmodel-binding-for-radio-input-of-boolean-type *****
 
 https://stackoverflow.com/questions/31879497/angular2-radio-button-binding ***** **
+
+https://stackoverflow.com/questions/42059444/how-to-set-radio-button-checked-in-angular-2 ****
