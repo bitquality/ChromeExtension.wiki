@@ -403,3 +403,5 @@ https://stackoverflow.com/questions/38097472/radio-button-for-boolean-property *
 https://juristr.com/blog/2016/11/ng2-binding-radiobutton-lists/ ***** **
 
 https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/radio **** *
+
+https://stackoverflow.com/questions/36802522/angular-2-ngmodel-binding-for-radio-input-of-boolean-type ***** **
