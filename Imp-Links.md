@@ -413,3 +413,5 @@ https://www.c-sharpcorner.com/article/bind-click-event-for-radio-buttons-in-angu
 https://coderwall.com/p/ybbopq/use-ng-value-for-ng-model-with-boolean-values ***** *
 
 https://stackoverflow.com/questions/36802522/angular-2-ngmodel-binding-for-radio-input-of-boolean-type *****
+
+https://stackoverflow.com/questions/31879497/angular2-radio-button-binding ***** **
