@@ -434,3 +434,5 @@ https://stackoverflow.com/questions/23570173/how-to-use-an-object-as-ng-value-of
 http://plnkr.co/edit/OnHXect37Phij9VAB0ET?p=preview radio 
 
 https://stackoverflow.com/questions/35945001/binding-select-element-to-object-in-angular ***** ***
+
+https://stackoverflow.com/questions/48444765/cant-bind-to-ngvalue-since-it-isnt-a-known-property-of-option ***** *
