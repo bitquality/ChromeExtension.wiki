@@ -87,6 +87,8 @@ http://dev.mariachi.com.br/europel/
  
 Data table 
 
+https://stackoverflow.com/questions/35699962/how-to-use-angular2-templates-with-ngfor-to-create-a-table-out-of-nested-arrays/44086855#44086855 table with object arrays
+
 ***** https://stackoverflow.com/questions/48186828/mat-table-is-not-displaying-data-on-ngonit-but-after-refresh-its-displaying
 
 
