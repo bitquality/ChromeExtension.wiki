@@ -438,3 +438,5 @@ https://stackoverflow.com/questions/35945001/binding-select-element-to-object-in
 https://stackoverflow.com/questions/42443903/after-adding-ngmodel-to-a-radio-button-group-the-default-checked-no-longe  *****
 
 https://stackoverflow.com/questions/48444765/cant-bind-to-ngvalue-since-it-isnt-a-known-property-of-option ***** *
+
+https://stackoverflow.com/questions/48782240/angular-cant-bind-to-ngvalue-since-it-isnt-a-known-property-of-mat-option?rq=1
