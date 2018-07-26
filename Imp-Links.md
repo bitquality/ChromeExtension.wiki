@@ -406,6 +406,8 @@ https://medium.com/@preethi.s/angular-custom-two-way-data-binding-3e618309d6c7
 
 https://angular.io/guide/template-syntax *****
 
+https://docs.angularjs.org/api/ng/input/input%5Bradio%5D ***** **
+
 https://stackoverflow.com/questions/38097472/radio-button-for-boolean-property *****
 
 https://juristr.com/blog/2016/11/ng2-binding-radiobutton-lists/ ***** **
