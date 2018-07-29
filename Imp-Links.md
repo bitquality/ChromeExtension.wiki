@@ -128,6 +128,10 @@ https://embed.plnkr.co/3QT7JQ/ ***** click rename of file
 https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_sidenav
 https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_modal2
  
+**HTTP request:**
+
+https://stackoverflow.com/questions/48186828/mat-table-is-not-displaying-data-on-ngonit-but-after-refresh-its-displaying
+
 Observable:
 
 ***** https://stackblitz.com/edit/angular-fh1kyp?file=src%2Fapp%2Ftodo%2Ftodo.component.ts
