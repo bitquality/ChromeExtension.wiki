@@ -131,6 +131,10 @@ https://www.w3schools.com/howto/howto_js_sidenav.asp
  
 animation modal dialog:
  
+https://medium.com/codingthesmartway-com-blog/angular-material-part-2-popups-modals-1ed0c2405f18
+
+http://www.agiratech.com/angular-typescript-modal-window/
+
 https://embed.plnkr.co/3QT7JQ/ ***** click rename of file
 https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_sidenav
 https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_modal2
