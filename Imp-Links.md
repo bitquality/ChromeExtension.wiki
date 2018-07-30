@@ -117,7 +117,9 @@ vertical menu on left
  
 https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_vertical_menu
  
- 
+https://stackblitz.com/angular/kgmaaabjnem?file=app%2Fmenu-icons-example.html **** menu table action column
+
+
 fixed side bar navigation
  
 https://www.w3schools.com/howto/howto_js_sidenav.asp
