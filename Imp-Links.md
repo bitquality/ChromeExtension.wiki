@@ -117,7 +117,10 @@ https://github.com/angular/material2/issues/5917
 
 https://stackoverflow.com/questions/49733172/angular-material-triggering-table-data-refresh
  
- 
+**Add button Table Cell conditionally:**
+
+https://stackoverflow.com/questions/47669161/angular-4-add-click-event-on-button-dynamically
+
 vertical menu on left
  
 https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_vertical_menu
