@@ -271,6 +271,8 @@ mat controls: (tabs) {
 
 https://stackoverflow.com/questions/44187153/vertical-table-with-dynamic-data ***** **
 
+https://stackoverflow.com/questions/49868019/angular-material-table-dynamic-columns-without-model dynamic table
+
 https://stackoverflow.com/questions/34308094/angularjs-vertical-ng-repeat ***
 
 https://stackoverflow.com/questions/48986419/how-to-show-the-dynamic-table-with-dropdown-in-angular-and-how-to-push-each-row *****
