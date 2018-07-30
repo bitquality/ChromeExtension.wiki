@@ -87,7 +87,7 @@ Company portal:
 http://dev.mariachi.com.br/europel/
  
  
-Data table 
+Data table (Grid)
 
 https://stackoverflow.com/questions/35699962/how-to-use-angular2-templates-with-ngfor-to-create-a-table-out-of-nested-arrays/44086855#44086855 table with object arrays *****
 
@@ -457,6 +457,6 @@ https://stackoverflow.com/questions/48782240/angular-cant-bind-to-ngvalue-since-
 
 https://stackoverflow.com/questions/47941071/check-radio-button-in-angular-2-when-there-is-ngmodel *****
 
-**Dynamic Add Columns DataTable:**
+**Dynamic Add Columns DataTable(Grid):** 
 
 http://plnkr.co/edit/Tyi2vsP7hbQCk5m920z0?p=preview
