@@ -64,6 +64,8 @@ true height or width: https://www.w3schools.com/css/css_boxmodel.asp
 
 TreeView Sample:
 
+https://stackblitz.com/angular/nkmjydodvnp?file=app%2Ftree-checklist-example.ts
+
 Please see the this link for examples
 
 http://angular-ui-tree.github.io/angular-ui-tree/#/basic-example .
