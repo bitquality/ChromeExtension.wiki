@@ -133,7 +133,10 @@ fixed side bar navigation
 https://www.w3schools.com/howto/howto_js_sidenav.asp
  
 animation modal dialog:
- 
+
+https://github.com/angular/material2/issues/3593 **** 
+
+
 https://medium.com/codingthesmartway-com-blog/angular-material-part-2-popups-modals-1ed0c2405f18
 
 http://www.agiratech.com/angular-typescript-modal-window/
