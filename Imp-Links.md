@@ -246,6 +246,8 @@ https://stackoverflow.com/questions/26632713/show-delete-button-on-right-side-of
 
 Show edit and delete on hover:
 
+https://stackoverflow.com/questions/42050087/angular-2-on-click-table-cell-make-it-editable
+
 ***** https://www.sitepoint.com/chrome-extension-angular-2/
 
 **Routing**:
