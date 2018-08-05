@@ -72,6 +72,9 @@ https://www.cc28tech.com/angular-multi-step-wizard-part-1/
 
 **TreeView Sample**:
 
+https://stackoverflow.com/questions/40366051/how-to-cast-all-nodes-of-a-nested-json-tree-to-instances-of-a-class-in-angular-2
+
+https://stackoverflow.com/a/45286646/1360087
 
 https://stackoverflow.com/questions/50581299/how-to-update-mat-tree-to-handle-add-children-nodes-to-leaf-nodes-convert-leaf ***** check stackblitz
 
