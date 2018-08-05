@@ -51,6 +51,10 @@ https://stackoverflow.com/questions/42798236/angular2-how-to-update-an-item-insi
 
 https://stackoverflow.com/questions/40565209/angular2-service-exposing-an-observable-collection-that-updates-every-second
 
+CRUD in angular typescript:
+
+https://www.codeproject.com/Articles/1191341/Angular-to-Angular-with-Angular-Material-UI-Compon
+
 css tricks opacity:
 
 https://www.w3schools.com/css/css3_box-sizing.asp *****
