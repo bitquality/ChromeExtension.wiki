@@ -65,8 +65,13 @@ https://css-tricks.com/manipulating-pixels-using-canvas/
 
 true height or width: https://www.w3schools.com/css/css_boxmodel.asp 
 
+Wizard or Stepper:
+
+https://www.cc28tech.com/angular-multi-step-wizard-part-1/
+
 
 **TreeView Sample**:
+
 
 https://stackoverflow.com/questions/50581299/how-to-update-mat-tree-to-handle-add-children-nodes-to-leaf-nodes-convert-leaf ***** check stackblitz
 
