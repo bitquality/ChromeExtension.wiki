@@ -66,15 +66,26 @@ https://css-tricks.com/manipulating-pixels-using-canvas/
 true height or width: https://www.w3schools.com/css/css_boxmodel.asp 
 
 
-TreeView Sample:
+**TreeView Sample**:
+
+https://stackoverflow.com/questions/50581299/how-to-update-mat-tree-to-handle-add-children-nodes-to-leaf-nodes-convert-leaf ***** check stackblitz
+
+https://stackoverflow.com/questions/50809370/angular-6-material-tree
+
+https://stackblitz.com/edit/cdk-nested-tree?file=src%2Fapp%2Fmytree%2Fmytree.component.ts
+
+https://github.com/angular/material2/issues/11703
+
+https://github.com/angular/material2/issues/11595
+https://stackoverflow.com/questions/51324524/get-parent-hierarchy-from-a-child-node-in-angular-6-material-tree
 
 https://stackblitz.com/angular/nkmjydodvnp?file=app%2Ftree-checklist-example.ts
 
-Please see the this link for examples
+https://angular2-tree.readme.io/docs/styling
 
 http://angular-ui-tree.github.io/angular-ui-tree/#/basic-example .
 
-Please see this for github
+
 
 https://github.com/angular-ui-tree/angular-ui-tree.
 
@@ -84,7 +95,8 @@ https://codepen.io/kamelagandhi/pen/WjOpVY
 
 https://material.angular.io/components/tree/overview
 
-Vertical Nav Bar:
+
+**Vertical Nav Bar**:
 
 https://www.w3schools.com/css/css_navbar.asp
 
