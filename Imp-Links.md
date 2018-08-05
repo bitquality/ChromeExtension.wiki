@@ -148,6 +148,8 @@ https://www.w3schools.com/howto/howto_js_sidenav.asp
  
 animation modal dialog:
 
+https://blog.thoughtram.io/angular/2017/11/13/easy-dialogs-with-angular-material.html
+
 https://www.codeproject.com/Articles/1191341/Angular-to-Angular-with-Angular-Material-UI-Compon
 
 https://www.codeproject.com/Articles/1179258/An-Angular-Modal-Dialog-with-Advanced-Functionalit ****
