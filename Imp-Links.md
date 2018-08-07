@@ -526,3 +526,7 @@ https://stackoverflow.com/questions/47941071/check-radio-button-in-angular-2-whe
 http://plnkr.co/edit/Tyi2vsP7hbQCk5m920z0?p=preview ***
 
 https://material.angular.io/components/table/examples *****
+
+input controls appearance:
+
+https://stackblitz.com/edit/angular-61fqsd?file=src%2Fapp%2Fapp.component.html
