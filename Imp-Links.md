@@ -53,6 +53,10 @@ https://stackoverflow.com/questions/40565209/angular2-service-exposing-an-observ
 
 **CRUD in angular typescript:**
 
+https://stackblitz.com/edit/local-storage-crud-app?file=app%2Finit-todos.ts
+
+http://mrbool.com/creating-a-crud-form-with-html5-local-storage-and-json/26719
+
 https://github.com/angular-university/angular-material-course/tree/2-data-table-finished/src/app
 
 https://developer.okta.com/blog/2017/12/04/basic-crud-angular-and-spring-boot
