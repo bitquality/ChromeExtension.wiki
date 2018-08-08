@@ -378,8 +378,7 @@ https://www.html5rocks.com/en/tutorials/webdatabase/todo/
 
 https://stackoverflow.com/questions/5364062/how-can-i-save-information-locally-in-my-chrome-extension
 
-https://www.c-sharpcorner.com/UploadFile/jj12345678910/a-simple-localstorage-demo-using-angularjs-and-html-5/
-
+indexeddb sql db
 https://www.c-sharpcorner.com/UploadFile/jj12345678910/a-simple-localstorage-demo-using-angularjs-and-html-5/
 
 https://www.html5rocks.com/en/tutorials/offline/storage/
