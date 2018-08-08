@@ -527,6 +527,8 @@ http://plnkr.co/edit/Tyi2vsP7hbQCk5m920z0?p=preview ***
 
 https://material.angular.io/components/table/examples *****
 
-input controls appearance:
+basic controls appearance:
+
+https://github.com/500tech/angular-tree-component/tree/master/example/cli/src/app ***** ***** tree controls n others
 
 https://stackblitz.com/edit/angular-61fqsd?file=src%2Fapp%2Fapp.component.html
