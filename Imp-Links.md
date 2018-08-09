@@ -8,6 +8,9 @@ https://www.tutorialspoint.com/angular4/angular4_materials.htm *****
 
 https://www.npmjs.com/package/xlsx
 
+**Table Design:**
+
+https://medium.com/@ct7/building-a-reusable-table-layout-for-your-angular-2-project-adf6bba3b498
 
 **SauceLabs Config: **
 
