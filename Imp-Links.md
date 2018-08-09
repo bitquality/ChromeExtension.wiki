@@ -140,7 +140,9 @@ Company portal:
 http://dev.mariachi.com.br/europel/
  
  
-Data table (Grid)
+ table (data Grid)
+
+https://material.io/design/components/data-tables.html#tables-within-cards ***** *****
 
 https://stackoverflow.com/questions/35699962/how-to-use-angular2-templates-with-ngfor-to-create-a-table-out-of-nested-arrays/44086855#44086855 table with object arrays *****
 
