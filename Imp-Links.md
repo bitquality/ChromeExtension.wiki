@@ -388,6 +388,8 @@ https://stackoverflow.com/questions/39984247/how-do-i-add-client-side-attributes
 
 **LocalStorage**:
 
+https://stackoverflow.com/questions/34269639/how-to-add-local-storage-in-angular
+
 https://www.html5rocks.com/en/tutorials/webdatabase/todo/
 
 https://stackoverflow.com/questions/5364062/how-can-i-save-information-locally-in-my-chrome-extension
