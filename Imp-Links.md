@@ -56,6 +56,8 @@ https://stackoverflow.com/questions/40565209/angular2-service-exposing-an-observ
 
 **CRUD in angular typescript:**
 
+https://medium.com/@willmendesneto/creating-a-single-crud-in-a-single-angularjs-controller-32dce2157587
+
 https://stackblitz.com/edit/local-storage-crud-app?file=app%2Ftodo.service.ts
 
 https://stackblitz.com/edit/local-storage-crud-app?file=app%2Ftodos%2Ftodos.component.html
