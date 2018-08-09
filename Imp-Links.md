@@ -175,11 +175,13 @@ https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_vertical_menu
  
 https://stackblitz.com/angular/kgmaaabjnem?file=app%2Fmenu-icons-example.html **** menu table action column
 
-RightClick Menu:
+**RightClick Menu**:
 
 https://stackoverflow.com/questions/45702435/how-to-angular-4-context-menu
 
-fixed side bar navigation
+https://stackoverflow.com/questions/41670017/angular-2-right-click-events
+
+**fixed side bar navigation**
  
 https://www.w3schools.com/howto/howto_js_sidenav.asp
  
