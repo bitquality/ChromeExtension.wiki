@@ -251,6 +251,10 @@ https://stackoverflow.com/questions/39535192/angular2-update-ui-after-deleting
 https://adrianmejia.com/blog/2016/10/01/angular-2-tutorial-create-a-crud-app-with-angular-cli-and-typescript/
 https://stackoverflow.com/questions/35763730/difference-between-constructor-and-ngoninit
 
+**Inject Service to another Service /Component:**
+
+https://stackoverflow.com/questions/43079444/angular-2-no-provider-for-injected-service
+
 ng commands:
 
 Actually, it is possible to provide the service (or guard, since that also needs to be provided) when creating the service.
