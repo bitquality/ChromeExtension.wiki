@@ -142,6 +142,8 @@ https://stackoverflow.com/questions/35297600/typescript-tsconfig-output-files-in
 
 ChromeExtension TypeScript:
 
+https://stackoverflow.com/questions/21048891/using-angular-in-extension-on-a-page-that-already-uses-angular
+
 https://stackoverflow.com/questions/41195654/angular2-chrome-extension-chrome-runtime-sendmessage-from-typescript?noredirect=1&lq=1
 
 https://www.sitepoint.com/chrome-extension-angular-2/
