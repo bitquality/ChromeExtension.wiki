@@ -1,8 +1,8 @@
 **WebDriverJS**:
 
-
+https://stackoverflow.com/questions/30863565/unit-testing-using-jasmine-and-typescript
 http://webdriver.io/guide/getstarted/boilerplate.html
-
+https://wiki.saucelabs.com/display/DOCS/Setting+Up+Karma+for+JavaScript+Unit+Testing#SettingUpKarmaforJavaScriptUnitTesting-InstallingKarmaandtheSampleKarmaProject
 
 Anything angular:  
 
