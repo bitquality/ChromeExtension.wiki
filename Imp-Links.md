@@ -1,5 +1,7 @@
 Toast/Snackbar:
 
+https://github.com/angular/material2/issues/10322
+
 https://alligator.io/angular/material-design-angular-reference/ angular ui controls
 
 https://www.reddit.com/r/Angular2/comments/8ak2ol/upload_a_csv_file_and_parse_it_with_papaparse/
