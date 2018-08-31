@@ -2,6 +2,8 @@ Toast/Snackbar:
 
 https://www.reddit.com/r/Angular2/comments/8ak2ol/upload_a_csv_file_and_parse_it_with_papaparse/
 
+https://stackoverflow.com/questions/46744611/how-to-read-a-csv-file-on-angular2-line-by-line
+
 https://support.spatialkey.com/spatialkey-sample-csv-data/
 
 https://stackblitz.com/angular/pdjeyrlpjpq?file=app%2Fsnack-bar-overview-example.ts
