@@ -1,6 +1,8 @@
 Toast/Snackbar:
 
 npm install @types/webdriverio
+npm install --save-dev jasmine @types/jasmine ts-node
+
 
 https://github.com/angular/material2/issues/10322
 
